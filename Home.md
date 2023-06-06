@@ -1,6 +1,10 @@
 ## REST Attribute Aggregator
 
-This reusable aggregator can be used for retrieving data from a REST endpoint and supports various options for configuring a HTTP request to that endpoint e.g. an API key. Below is an example of the full configuration with explanations for the options:
+This reusable aggregator can be used for retrieving data from a REST endpoint and supports various options for configuring a HTTP request to that endpoint e.g. an API key. 
+
+New entries are added in attributeAuthorities.yml.
+
+Below is an example of the full configuration with explanations for the options:
 
     - {
       id: "<id>",
